@@ -8,7 +8,7 @@ export default function INSTA() {
   return (
     <div className='boxx'>
      <div className='pll'> <img src={player} width={30}/></div>
-      <p className='namme'> akbarssha vp</p>
+      <p className='namme'> akbarssha malappuram</p>
 
      <div className='frshn'> <img src={freshen} width={200}/>
       
