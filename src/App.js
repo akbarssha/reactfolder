@@ -16,7 +16,8 @@ import Usememoz from './components/Usememoz';
 import UsestateForm from './components/UsestateForm';
 import UsereducerForm from './components/UsereducerForm';
 import UserefFocus from './components/UserefFocus';
-import Use from "./components/Usecontext"
+import UseContext from './components/Usecontext';
+
 
 function App() {
   return (
@@ -35,7 +36,9 @@ function App() {
          <Route path="/if"element={<UsestateForm/>}/>
          <Route path="/ir"element={<UsereducerForm/>}/>
          <Route path="/is"element={<UserefFocus/>}/>
-         <Route path="/ij"element={<Usecontext/>}/>
+         <Route path="/ee"element={<UseContext/>}/>
+
+
          
          
          
